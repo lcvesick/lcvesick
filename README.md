@@ -37,13 +37,24 @@
         kya , luna , clown , ian/gen , kize, rex , amy + green names! i love u guys!
           <br><br>
           <strong>discord oomfies!</strong> amy , adri , vivi , chu , evie , jas , canni , ju , parker etc !!
+          <br><br>
+          <summary>wip links</summary>
+          <br>
       </td>
     </tr>
   </table>
 </div>
 <div align="center">
-<br><br>
+<br>
+<div align="center">
+  ₍^. .^₎⟆ . . what are you listening to?
+  <p align="center">
+  <a href="https://spotify-github-profile.kittinanx.com/api/view?uid=31j55drdcwueigkmnyllg7jcgv2i&redirect=true">
+    <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=31j55drdcwueigkmnyllg7jcgv2i&cover_image=true&theme=novatorem&show_offline=false&background_color=b9acac&interchange=false&profanity=false&hide_remaster=false&bar_color=e4a99a&bar_color_cover=false">
+  </a>
+</p>
+</div>
+
 <img width="700" src="https://files.catbox.moe/h7ibeo.png" alt="divider">
 </div>
 
-this is a wip ok?
