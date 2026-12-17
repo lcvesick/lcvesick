@@ -45,7 +45,7 @@
 <div align="center">
   <summary>☆ linkies!</summary>
           <a href="https://cuteranpo.atabook.org/">atabook!</a> &nbsp; &nbsp; <a href="https://guns.lol/yurisouheki">guns.lol!</a>
-<br><br><br>
+<br><br>
 <div align="center">
   ₍^. .^₎⟆ . . music activity .
   <p align="center">
