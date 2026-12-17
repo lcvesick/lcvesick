@@ -1,11 +1,12 @@
 
 <div align="center">
+  <br><br>
 <img width="300" height="230" alt="937eae28b022a8a7b2a802c594c2a164" src="https://github.com/user-attachments/assets/92448571-95e9-4120-86f7-469f38788633" />
-<br><br>
+<br><br><br>
 <img width="700" src="https://files.catbox.moe/cnvhrx.png" alt="divider">
 <br><br>
 </div>
-<br>
+<br><br>
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Quicksand&pause=1000&color=C96B83&width=435&lines=%22.+.+jokes+on+you%2C+stupid+boy!%22;%22I+won't+let+you+kill+my+joy.%22" alt="Typing SVG" /></a>
 
 <div align="center">
