@@ -20,14 +20,20 @@
         <details>
           <summary>my info!</summary>
           <br>
-          𝓪bout me: hi! call me nini, or other names such as nia & ryuu (ps. i also have other names depending on my mood. check it <a href="https://ninisnames.straw.page">out!</a>) i am 15 years old (21+ iwc unless friends/people i've interacted with AND i find chill) i use she / they / any pronouns !
-        </details>
+          <strong>𝓪bout me</strong>: hi! call me nini, or other names such as nia & ryuu (ps. i also have other names depending on my mood. check it <a href="https://ninisnames.straw.page">out!</a>) i am 15 years old (21+ iwc unless friends/people i've interacted with AND i find chill) i use she / they / any pronouns !
+          <br><br>
+          <strong>𝓷otice me?</strong><br> ALWAYS c+h+k with me, even if I had dni/iwc+ on! (unless stated clearly.) I love making new friends (multifandom and etc!!)
       </td>
       <td align="center">
         <img src="https://files.catbox.moe/4p2krh.png" width="200" alt="Right Icon">
         <br>
-        <strong>my PAWNS! ٩(ˊᗜˋ*)و</strong>
+        <details>
+          <summary><strong>my PAWNS! ٩(ˊᗜˋ*)و</strong></summary>
+          <br>
+        everyone.
       </td>
     </tr>
   </table>
 </div>
+
+this is a wip ok?
