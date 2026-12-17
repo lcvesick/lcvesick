@@ -6,7 +6,7 @@
 <img width="700" src="https://files.catbox.moe/cnvhrx.png" alt="divider">
 <br><br>
 </div>
-<br><br>
+<br>
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Quicksand&pause=1000&color=C96B83&width=435&lines=%22.+.+jokes+on+you%2C+stupid+boy!%22;%22I+won't+let+you+kill+my+joy.%22" alt="Typing SVG" /></a>
 
 <div align="center">
