@@ -34,9 +34,9 @@
         <details>
           <summary><strong>my PAWNS! ٩(ˊᗜˋ*)و</strong></summary>
           <br>
-        kya , luna , clown , ian/gen , kize, rex , amy + green names! ♡♡
+        kya , luna , clown , ian/gen , kize + green names! ♡♡
           <br><br>
-          <strong>discord oomfies!</strong> amy , adri , vivi , chu , evie , jas , canni , ju , parker etc !! ♡♡
+          <strong>discord oomfies!</strong> amy , adri , vivi , chu , evie , jas , canni , ju , parker, ddm, rex, yue, anki, marii, gaki, garde, nycto etc !! ♡♡
           <br><br>
       </td>
     </tr>
