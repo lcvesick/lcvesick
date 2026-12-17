@@ -1,6 +1,5 @@
 
 <div align="center">
-WIPP
 <img width="300" height="230" alt="937eae28b022a8a7b2a802c594c2a164" src="https://github.com/user-attachments/assets/92448571-95e9-4120-86f7-469f38788633" />
 <br><br>
 <img width="700" src="https://files.catbox.moe/cnvhrx.png" alt="divider">
