@@ -38,7 +38,7 @@
           <br><br>
           <strong>discord oomfies!</strong> amy , adri , vivi , chu , evie , jas , canni , ju , parker etc !! ♡♡
           <br><br>
-          <summary>wip links</summary>
+          <summary>linkies</summary>
           <br>
           <a href="https://cuteranpo.atabook.org/">atabook!</a> &nbsp; <a href="https://guns.lol/yurisouheki">guns.lol!</a>
       </td>
