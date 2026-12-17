@@ -1,31 +1,33 @@
 
+<div align="center">
+WIPP
+<img width="300" height="230" alt="937eae28b022a8a7b2a802c594c2a164" src="https://github.com/user-attachments/assets/92448571-95e9-4120-86f7-469f38788633" />
+<br><br>
+<img width="700" src="https://files.catbox.moe/cnvhrx.png" alt="divider">
+<br><br>
+</div>
+<br>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Quicksand&pause=1000&color=C96B83&width=435&lines=%22.+.+jokes+on+you%2C+stupid+boy!%22;%22I+won't+let+you+kill+my+joy.%22" alt="Typing SVG" /></a>
 
 <div align="center">
-
-<img width="700" src="https://files.catbox.moe/cc5m6c.png" alt="Markdown">
-
-#### self-sabotage is a sweet romance . .
-**nini**ㅤ,ㅤniaㅤorㅤryuuㅤ/ᐠ - ˕ -マ<br>
-5teenㅤ,ㅤ02juneㅤ,ㅤshe / they / anyㅤprns<br>
-
-c+h is *HEAVILY* encouraged , regardless if i have dni/iwc+ on!! i love making new friends!! <33
-
-if i do not respond , i am most likely afk , offtab **(w2i!!)** or asleep. usually slow responses.<br>
-
-i tend to be 'moody' (dissociating , crying etc) often so i may be **sv / nv** (semi-verbal / non-verbal) i may also avoid crowds / large groups *(may sometimes include party)* if i am in such a mood. may **also** be selective in who i talk to.<br>
-
-**please respect my boundaries**; if i am uncomfortable and you continue to persist , i will have to hide or block.<br>
-
-ฅ(ᵔ꒳ ᵔマ.ᐟ
-<br><br>
-<img src="https://files.catbox.moe/7wbl8v.gif" width="80%" alt="ranpo">
-<details>
-  <summary>links!!</summary>
-  <br>
-
-[currently involved in..](https://guns.lol/yurisouheki)
-
-[sign dat ata!!](https://cuteranpo.atabook.org/)
-</details>
-
+  <table width="500">
+    <tr>
+      <td align="center">
+        <img src="https://cdn.discordapp.com/attachments/1315918155406770186/1583074766397513879/Untitled556_20261217185346.png?ex=6b2510c4&is=6b23bf44&hm=40d723d2d9d41ee53113013fea6dae30a7270e358789d49af8c08d84e0ce69f5" width="300" alt="Left Icon">
+        <br>
+        <strong> u + me = <3</strong>
+        <br>
+        <details>
+          <summary>my info!</summary>
+          <br>
+          𝓪bout me: hi! call me nini, or other names such as nia & ryuu (ps. i also have other names depending on my mood. check it <a href="https://ninisnames.straw.page">out!</a>) i am 15 years old (21+ iwc unless friends/people i've interacted with AND i find chill) i use she / they / any pronouns !
+        </details>
+      </td>
+      <td align="center">
+        <img src="https://files.catbox.moe/4p2krh.png" width="200" alt="Right Icon">
+        <br>
+        <strong>my PAWNS! ٩(ˊᗜˋ*)و</strong>
+      </td>
+    </tr>
+  </table>
 </div>
