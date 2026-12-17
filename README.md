@@ -34,12 +34,13 @@
         <details>
           <summary><strong>my PAWNS! ٩(ˊᗜˋ*)و</strong></summary>
           <br>
-        kya , luna , clown , ian/gen , kize, rex , amy + green names! i love u guys!
+        kya , luna , clown , ian/gen , kize, rex , amy + green names! ♡♡
           <br><br>
-          <strong>discord oomfies!</strong> amy , adri , vivi , chu , evie , jas , canni , ju , parker etc !!
+          <strong>discord oomfies!</strong> amy , adri , vivi , chu , evie , jas , canni , ju , parker etc !! ♡♡
           <br><br>
           <summary>wip links</summary>
           <br>
+          <a href="https://cuteranpo.atabook.org/">atabook!</a> &nbsp; <a href="https://guns.lol/yurisouheki">guns.lol!</a>
       </td>
     </tr>
   </table>
