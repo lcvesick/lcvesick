@@ -41,5 +41,9 @@
     </tr>
   </table>
 </div>
+<div align="center">
+<br><br>
+<img width="700" src="https://files.catbox.moe/h7ibeo.png" alt="divider">
+</div>
 
 this is a wip ok?
