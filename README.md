@@ -15,12 +15,12 @@
       <td align="center">
         <img src="https://cdn.discordapp.com/attachments/1315918155406770186/1583074766397513879/Untitled556_20261217185346.png?ex=6b2510c4&is=6b23bf44&hm=40d723d2d9d41ee53113013fea6dae30a7270e358789d49af8c08d84e0ce69f5" width="300" alt="Left Icon">
         <br>
-        <strong> u + me = <3</strong>
+        <strong> 5teen , june02 🎂</strong>
         <br>
         <details>
           <summary>my info!</summary>
           <br>
-          <strong>𝒂bout me</strong>: hi! call me nini, or other names such as nia & ryuu (ps. i also have other names depending on my mood. check it <a href="https://ninisnames.straw.page">out!</a>) i am 15 years old (21+ iwc unless friends/people i've interacted with AND i find chill) i use she / they / any pronouns !
+          <strong>𝒂bout me</strong>: hi! call me nini, or other names such as nia & ryuu (ps. i also have other names depending on my mood. check it <a href="https://ninisnames.straw.page">out!</a>), i use she / they / any prns, 21+ iwc unless friends/people i've interacted with AND i find chill. i get shy interacting sometimes, so int enc!
           <br><br>
           <strong>𝒏otice me?</strong><br> ALWAYS c+h+k with me, even if I have dni/iwc+ on! (unless stated otherwise.) I love making new friends (fandom & multi!!) if i do not respond, i am most likely afk , offtab (w2i! but i may not always see, sorry!) or asleep; usually slow or selective responses.
           <br><br>
@@ -38,16 +38,16 @@
           <br><br>
           <strong>discord oomfies!</strong> amy , adri , vivi , chu , evie , jas , canni , ju , parker etc !! ♡♡
           <br><br>
-          <summary>☆ linkies!</summary>
-          <a href="https://cuteranpo.atabook.org/">atabook!</a> &nbsp; <a href="https://guns.lol/yurisouheki">guns.lol!</a>
       </td>
     </tr>
   </table>
 </div>
 <div align="center">
-<br>
+  <summary>☆ linkies!</summary>
+          <a href="https://cuteranpo.atabook.org/">atabook!</a> &nbsp; &nbsp; <a href="https://guns.lol/yurisouheki">guns.lol!</a>
+<br><br><br>
 <div align="center">
-  ₍^. .^₎⟆ . . what are you listening to?
+  ₍^. .^₎⟆ . . music activity .
   <p align="center">
   <a href="https://spotify-github-profile.kittinanx.com/api/view?uid=31j55drdcwueigkmnyllg7jcgv2i&redirect=true">
     <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=31j55drdcwueigkmnyllg7jcgv2i&cover_image=true&theme=novatorem&show_offline=false&background_color=b9acac&interchange=false&profanity=false&hide_remaster=false&bar_color=e4a99a&bar_color_cover=false">
