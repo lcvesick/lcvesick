@@ -44,7 +44,7 @@
 </div>
 <div align="center">
   <summary>☆ linkies!</summary>
-          <a href="https://cuteranpo.atabook.org/">atabook!</a> &nbsp; &nbsp; <a href="https://guns.lol/yurisouheki">guns.lol!</a>
+          <a href="https://cuteranpo.atabook.org/">atabook!</a> &nbsp; &nbsp; <a href="https://guns.lol/yurisouheki">guns.lol!</a> &nbsp; &nbsp; <a href="https://open.spotify.com/playlist/5J3LJOH6uWEw6ImXjdW8SE?si=h_PkO6mhSfurc8rsLoFjMA&utm_source=copy-link&sci=spotify%3Acard-config%3A00ab2NPreDxUbdMOfwTpsq">repeats!</a> &nbsp; &nbsp; <a href="https://discord.com/users/1178622135028174889">dc!</a> &nbsp; &nbsp; <a href=https://www.roblox.com/share?code=b6f93f0d72b2c54189b849726f35af94&type=Profile&source=ProfileShare&stamp=1797865152790">rblx!</a>
 <br><br>
 <div align="center">
   ₍^. .^₎⟆ . . music activity .
