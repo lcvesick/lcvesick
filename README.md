@@ -13,7 +13,7 @@
   <table width="500">
     <tr>
       <td align="center">
-        <img src="https://cdn.discordapp.com/attachments/1315918155406770186/1583074766397513879/Untitled556_20261217185346.png?ex=6b2510c4&is=6b23bf44&hm=40d723d2d9d41ee53113013fea6dae30a7270e358789d49af8c08d84e0ce69f5" width="300" alt="Left Icon">
+        <img src="https://files.catbox.moe/czzuxq.png" width="300" alt="Left Icon">
         <br>
         <strong> 5teen , june02 🎂</strong>
         <br>
