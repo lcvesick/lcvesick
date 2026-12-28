@@ -24,7 +24,7 @@
           <br><br>
           <strong>𝒏otice me?</strong><br> ALWAYS c+h+k with me, even if I have dni/iwc+ on! (unless stated otherwise.) I love making new friends (fandom & multi!!) if i do not respond, i am most likely afk , offtab (w2i! but i may not always see, sorry!) or asleep; usually slow or selective responses.
           <br><br>
-          <strong>𝒄aution!</strong> i tend to have mood swings (dissociating, crying etc) often so I may be <strong>sv / nv</strong> (semi-verbal / non-verbal). i may also avoid crowds / large groups (may sometimes include party) as well. i may also be selective in who i talk to.
+          <strong>𝒄aution!</strong> i tend to have mood swings (dissociating, crying etc) often so I may be <strong>sv / nv</strong> (semi-verbal / non-verbal). i may also avoid crowds / large groups (may sometimes include party) as well.
           <br><br>
           <strong>PLEASE respect my boundaries.</strong> if i am uncomfortable and you continue to persist, i will have to hide or block you.
       </td>
