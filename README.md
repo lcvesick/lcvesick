@@ -26,7 +26,17 @@
   <summary>status!</summary>
   <br>
   ALWAYS c+h with me, even if i may have iwc+ on! i'm always in need of cudcomf ^^ (AND new friends!!) if i do not respond, i'm most likely afk, offtab (w2i! but i may not respond sometimes..) or asleep; usually slow/late responses (for questions, tell me in my atabook!)
-  
 </details>
-</div>
 
+<details>
+    <summary>boundaries!</summary>
+    i tend to be 'moody' (crying, venting, dissociating etc) often so i may be <strong>sv / nv (semi / non-verbal)</strong> i usually avoid large crowd / groups (sometimes party) if i am in a mood; cudcomf is encouraged if i'm alone ♡
+  <br>
+  please respect my boundaries. if i am uncomfortable and you continue to persist, i will have to hide / block.
+  </details>
+
+  <br>
+
+  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Bricolage+Grotesque&duration=2500&pause=600&color=C0A29D&center=true&width=310&lines=the+one+that+you+wanted;but+never+the+one+that+you'll+love." alt="Typing SVG" /></a>
+<br>
+</div>
