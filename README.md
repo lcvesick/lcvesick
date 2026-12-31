@@ -44,3 +44,11 @@
 <br>
 check out <a href="https://open.spotify.com/playlist/5J3LJOH6uWEw6ImXjdW8SE?si=GchXBnpyRWeSt8FAKgK0og&utm_source=copy-link&pi=EwDXN0I5SqaMa&sci=spotify%3Acard-config%3A75bI7j1UPJ8ClkBdd9GrVo">my repeats!</a>
 </div>
+
+<br><br><br>
+
+<div align="left">
+  <img src="https://files.catbox.moe/ntcpac.png" width="600" />
+  &nbsp; &nbsp;
+  <img src="https://files.catbox.moe/lbid1l.png" width="250"/>
+</div>
