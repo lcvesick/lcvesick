@@ -64,4 +64,9 @@
   &nbsp; &nbsp;
   no i hate chuuya ihope hepoopshimself
 </details>
+
+<details>
+  <summary>awards!!!!</summary>
+  <a href="https://github.com/pt-everypony">pt-everypony</a> , <a href="https://github.com/pt-fashion">pt-fashion</a> 's ranpo edogawa!! thanks you!! ^^
+</details>
 </div>
