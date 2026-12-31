@@ -56,10 +56,10 @@
   &nbsp; &nbsp;
   <strong>discordmooties</strong> : amypee, vivipee, adripee, rexpee, yuepee, ankipee, gardepee, gakipee, ddmpee, nyctopee, sevpee, chupee, eviepee, jaspee, jupee, parkerpee, cannipee, amberpee etc I CSNT REMEMBER U ALL BUT I LPVE U BUMS
 
-  <img src="https://files.catbox.moe/6ws89k.jpg" width="200"/>
-  <img src="https://files.catbox.moe/wqnihx.jpg" width="200"/>
-  <img src="https://files.catbox.moe/xqcmxw.jpg" width="200"/>
-  <img src="https://files.catbox.moe/osapoa.jpg" width="200"/>
+  <img src="https://files.catbox.moe/6ws89k.jpg" width="250"/>
+  <img src="https://files.catbox.moe/wqnihx.jpg" width="250"/>
+  <img src="https://files.catbox.moe/1e0d2r.jpg" width="250"/>
+  <img src="https://files.catbox.moe/osapoa.jpg" width="250"/>
   <br>
   &nbsp; &nbsp;
   evil pawns
