@@ -2,7 +2,7 @@
   <img src="https://komarev.com/ghpvc/?username=lcvesick&color=ab8e7d&label=﹒suspects?!" alt="Profile views" />
 </div>
 <br>
-<p align="right">
+<p align="centre">
 <img align="left" src="https://files.catbox.moe/wb0l8o.png" width="450" alt="My Image" />
 <p>
 <p align="centre">
