@@ -7,7 +7,7 @@
 <p>
 <p align="centre">
 <br><br>
-&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; panini &nbsp; , &nbsp; nia &nbsp; or &nbsp; ryuu &nbsp; ( <a href="https://ninisnames.straw.page">other names</a> )
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;panini &nbsp; , &nbsp; nia &nbsp; or &nbsp; ryuu &nbsp; ( <a href="https://ninisnames.straw.page">other names</a> )
   <br><br>
   wip wip wip
 <br clear="both" />
