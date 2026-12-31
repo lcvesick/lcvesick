@@ -4,7 +4,7 @@
 
 <br>
 
-<img align="left" width="500" src="https://files.catbox.moe/wb0l8o.png" />
+<img align="left" width="450" src="https://files.catbox.moe/wb0l8o.png" />
 
 <br>
 
