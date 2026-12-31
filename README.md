@@ -7,7 +7,7 @@
 <p>
 <p align="centre">
 <br><br>
-&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; ; panini &nbsp; , &nbsp; nia &nbsp; or &nbsp; ryuu &nbsp; + &nbsp; <a href="https://ninisnames.straw.page">other names</a>
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; ;⠀panini &nbsp; , &nbsp; nia &nbsp; or &nbsp; ryuu &nbsp; + &nbsp; <a href="https://ninisnames.straw.page">other names</a>
   <br>
 &nbsp; &nbsp; &nbsp; &nbsp; minor⠀𓏻⠀02June ❤︎⠀𓏻⠀she ノ it ノ any⠀prns !
 <br clear="both" />
