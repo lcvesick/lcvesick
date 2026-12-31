@@ -38,8 +38,6 @@
   please respect my boundaries. if i am uncomfortable and you continue to persist, i will have to hide / block.
   </details>
 
-  <br>
-
   <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Bricolage+Grotesque&duration=2500&pause=600&color=C0A29D&center=true&width=310&lines=the+one+that+you+wanted;but+never+the+one+that+you'll+love." alt="Typing SVG" /></a>
 <br>
 </div>
