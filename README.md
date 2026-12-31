@@ -47,8 +47,15 @@ check out <a href="https://open.spotify.com/playlist/5J3LJOH6uWEw6ImXjdW8SE?si=G
 
 <br><br><br>
 
-<div align="left">
-  <img src="https://files.catbox.moe/ntcpac.png" width="550" />
+<div align="center">
+  <img src="https://files.catbox.moe/ntcpac.png" width="650" />
+<details>
+  <summary>my oompa loompas</summary>
+  <br>
+  <a href="https://github.com/sweetwinee">kya-chan</a>, luna-chan, clownyy, <a href="https://github.com/Xxi4n">ian-sama</a>, <a href="https://github.com/Scarlett-fire">scarlettttt</a>, <a href="https://github.com/08clipse">osamupoop~</a> + green namess/fllwing !! luv u cuties!!/p
+  
   &nbsp; &nbsp;
-  <img src="https://files.catbox.moe/lbid1l.png" width="250"/>
+  
+  <strong>discordmooties</strong> : amypee, vivipee, adripee, rexpee, yuepee, ankipee, gardepee, gakipee, ddmpee, nyctopee, sevpee, chupee, eviepee, jaspee, jupee, parkerpee, cannipee, amberpee etc I CSNT REMEMBER U ALL BUT I LPVE U BUMS
+</details>
 </div>
