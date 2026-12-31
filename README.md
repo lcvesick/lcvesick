@@ -62,6 +62,6 @@
   <img src="https://files.catbox.moe/osapoa.jpg" width="250"/>
   <br>
   &nbsp; &nbsp;
-  evil pawns
+  no i hate chuuya ihope hepoopshimself
 </details>
 </div>
