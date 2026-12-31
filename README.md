@@ -32,6 +32,7 @@
 
 <details>
     <summary>boundaries!</summary>
+  <br>
     i tend to be 'moody' (crying, venting, dissociating etc) often so i may be <strong>sv / nv (semi / non-verbal)</strong> i usually avoid large crowd / groups (sometimes party) if i am in a mood; cudcomf is encouraged if i'm alone ♡
   <br><br>
   please respect my boundaries. if i am uncomfortable and you continue to persist, i will have to hide / block.
