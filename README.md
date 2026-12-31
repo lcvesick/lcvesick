@@ -1,4 +1,4 @@
-<div align="centre">
+<div align="center">
   <img src="https://komarev.com/ghpvc/?username=lcvesick&color=ab8e7d&label=﹒suspects?!" alt="Profile views" />
 </div>
 
