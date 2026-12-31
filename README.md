@@ -19,7 +19,9 @@
 <details>
   <summary>info!</summary>
   <br>
-  i try to match the mood of the current conversation, i'm usually avoidant of new people, but i promise i'm not trying to be rude: i'm just shy :'), i also usually just stay away from large crowds / groups (rarely may include party)
+  i try to match the mood of the current conversation, i'm usually avoidant of new people, but i promise i'm not trying to be rude: i'm just shy :')
+  <br><br>
+  i <strong>yumekin</strong> with Ranpo! (both fictkin & yume), also fictkin with pinkie pie, amy rose and furina kinda !!
 </details>
 
 <details>
@@ -31,7 +33,7 @@
 <details>
     <summary>boundaries!</summary>
     i tend to be 'moody' (crying, venting, dissociating etc) often so i may be <strong>sv / nv (semi / non-verbal)</strong> i usually avoid large crowd / groups (sometimes party) if i am in a mood; cudcomf is encouraged if i'm alone ♡
-  <br>
+  <br><br>
   please respect my boundaries. if i am uncomfortable and you continue to persist, i will have to hide / block.
   </details>
 
