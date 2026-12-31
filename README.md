@@ -45,7 +45,7 @@
 check out <a href="https://open.spotify.com/playlist/5J3LJOH6uWEw6ImXjdW8SE?si=GchXBnpyRWeSt8FAKgK0og&utm_source=copy-link&pi=EwDXN0I5SqaMa&sci=spotify%3Acard-config%3A75bI7j1UPJ8ClkBdd9GrVo">my repeats!</a>
 </div>
 
-<br><br><br>
+<br><br>
 
 <div align="center">
   <img src="https://files.catbox.moe/ntcpac.png" width="650" />
@@ -55,7 +55,6 @@ check out <a href="https://open.spotify.com/playlist/5J3LJOH6uWEw6ImXjdW8SE?si=G
   <a href="https://github.com/sweetwinee">kya-chan</a>, luna-chan, clownyy, <a href="https://github.com/Xxi4n">ian-sama</a>, <a href="https://github.com/Scarlett-fire">scarlettttt</a>, <a href="https://github.com/08clipse">osamupoop~</a> + green namess/fllwing !! luv u cuties!!/p
   
   &nbsp; &nbsp;
-  
   <strong>discordmooties</strong> : amypee, vivipee, adripee, rexpee, yuepee, ankipee, gardepee, gakipee, ddmpee, nyctopee, sevpee, chupee, eviepee, jaspee, jupee, parkerpee, cannipee, amberpee etc I CSNT REMEMBER U ALL BUT I LPVE U BUMS
 </details>
 </div>
