@@ -40,4 +40,7 @@
 
   <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Bricolage+Grotesque&duration=2500&pause=600&color=C0A29D&center=true&width=310&lines=the+one+that+you+wanted;but+never+the+one+that+you'll+love." alt="Typing SVG" /></a>
 <br>
+<img src="https://spotify-github-profile.kittinanx.com/api/view?uid=31j55drdcwueigkmnyllg7jcgv2i&cover_image=true&theme=novatorem&show_offline=false&background_color=b9acac&interchange=false&profanity=false&hide_remaster=false&bar_color=e4a99a&bar_color_cover=false">
+<br>
+check out <a href="https://open.spotify.com/playlist/5J3LJOH6uWEw6ImXjdW8SE?si=GchXBnpyRWeSt8FAKgK0og&utm_source=copy-link&pi=EwDXN0I5SqaMa&sci=spotify%3Acard-config%3A75bI7j1UPJ8ClkBdd9GrVo">my repeats!</a>
 </div>
