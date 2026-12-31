@@ -42,7 +42,7 @@
 <br>
 <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=31j55drdcwueigkmnyllg7jcgv2i&cover_image=true&theme=novatorem&show_offline=false&background_color=b9acac&interchange=false&profanity=false&hide_remaster=false&bar_color=e4a99a&bar_color_cover=false">
 <br>
-check out <a href="https://open.spotify.com/playlist/5J3LJOH6uWEw6ImXjdW8SE?si=GchXBnpyRWeSt8FAKgK0og&utm_source=copy-link&pi=EwDXN0I5SqaMa&sci=spotify%3Acard-config%3A75bI7j1UPJ8ClkBdd9GrVo">my repeats!</a>
+<a href="https://cuteranpo.atabook.org/">新book</a> , <a href="https://guns.lol/yurisouheki">guns.lol</a> , <a href="https://ranpointheada.straw.page/">visual novel sp</a>
 </div>
 
 <br>
@@ -55,5 +55,13 @@ check out <a href="https://open.spotify.com/playlist/5J3LJOH6uWEw6ImXjdW8SE?si=G
   
   &nbsp; &nbsp;
   <strong>discordmooties</strong> : amypee, vivipee, adripee, rexpee, yuepee, ankipee, gardepee, gakipee, ddmpee, nyctopee, sevpee, chupee, eviepee, jaspee, jupee, parkerpee, cannipee, amberpee etc I CSNT REMEMBER U ALL BUT I LPVE U BUMS
+
+  <img src="https://files.catbox.moe/6ws89k.jpg" width="200"/>
+  <img src="https://files.catbox.moe/wqnihx.jpg" width="200"/>
+  <img src="https://files.catbox.moe/xqcmxw.jpg" width="200"/>
+  <img src="https://files.catbox.moe/osapoa.jpg" width="200"/>
+  <br>
+  &nbsp; &nbsp;
+  evil pawns
 </details>
 </div>
