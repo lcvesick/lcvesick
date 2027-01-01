@@ -31,7 +31,7 @@
 </details>
 
 <details>
-    <summary>boundaries!</summary>
+    <summary>caution!</summary>
   <br>
     i tend to be 'moody' (crying, venting, dissociating etc) often so i may be <strong>sv / nv (semi / non-verbal)</strong> i usually avoid large crowd / groups (sometimes party) if i am in a mood; cudcomf is encouraged if i'm alone ♡
   <br><br>
@@ -57,10 +57,10 @@
   
   <strong>discordmooties</strong> : amypee, vivipee, adripee, rexpee, yuepee, ankipee, gardepee, gakipee, ddmpee, nyctopee, sevpee, chupee, eviepee, jaspee, jupee, parkerpee, cannipee, amberpee etc I CSNT REMEMBER U ALL BUT I LPVE U BUMS
 
-  <img src="https://files.catbox.moe/6ws89k.jpg" width="250"/>
+  <img src="https://files.catbox.moe/1xhsmm.jpg" width="250"/>
   <img src="https://files.catbox.moe/wqnihx.jpg" width="250"/>
   <img src="https://files.catbox.moe/1e0d2r.jpg" width="250"/>
-  <img src="https://files.catbox.moe/osapoa.jpg" width="250"/>
+  <img src="https://files.catbox.moe/30z1gy.jpg" width="250"/>
   <br>
   &nbsp; &nbsp;
   no i hate chuuya ihope hepoopshimself
